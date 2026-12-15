@@ -185,8 +185,8 @@ class BaseSettingsServiceProvider extends ServiceProvider
 
         $imagecache["widen-logo"] = WidenLogo::class;
 
- //       app()->config['imagecache.templates'] = $imagecache;
-        app()->config['image-filter.templates'] = $imagecache;
+        app()->config['imagecache.templates'] = $imagecache;
+        //app()->config['image-filter.templates'] = $imagecache;
     }
 
     /**
