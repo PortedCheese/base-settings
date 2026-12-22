@@ -11,7 +11,7 @@
     Юридический адрес: {{ config("policy.address","") }}<br>
     Сайт: <a href="{{ route("home") }}">{{ route("home") }}</a><br>
     Электронная почта: {{ config("policy.email","") }}<br>
-{{--    Телефон: {{ config("policy.phone","") }}<br>--}}
+    @if( config("policy.phone",false))Телефон: {{ config("policy.phone", "") }}@endif
 <h2>
     1. Общие положения
 </h2>
@@ -124,5 +124,5 @@
     Юридический адрес: {{ config("policy.address","") }}<br>
     Сайт: <a href="{{ route("home") }}">{{ route("home") }}</a><br>
     Электронная почта: {{ config("policy.email","") }}<br>
-{{--    Телефон: {{ config("policy.phone","") }}<br>--}}
+    @if( config("policy.phone",false))Телефон: {{ config("policy.phone", "") }}@endif
 </p>

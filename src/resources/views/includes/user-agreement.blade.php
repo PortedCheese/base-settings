@@ -46,5 +46,5 @@
     Адрес электронной почты: {{ config("policy.email", "") }} <br>
     @if( config("policy.phone",false))
        Телефон: {{ config("policy.phone", "") }}
-    @endisset
+    @endif
 </p>
