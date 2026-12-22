@@ -43,5 +43,8 @@
 <p>
     {{ config("policy.params", "") }} <br>
     Адрес: {{ config("policy.address", "") }} <br>
-{{--    Телефон: {{ config("policy.phone", "") }}--}}
+    Адрес электронной почты: {{ config("policy.email", "") }} <br>
+    @if( config("policy.phone",false))
+       Телефон: {{ config("policy.phone", "") }}
+    @endisset
 </p>
